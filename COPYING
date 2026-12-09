@@ -1,0 +1,46 @@
+Copyright (c) 2026 Loongson Technology Corporation Limited.
+All rights reserved.
+
+Confidential and Proprietary Information.
+
+The program libraries, binaries, and headers (hereafter "Software") distributed
+in this repository contain confidential and proprietary information of Loongson
+Technology Corporation Limited (hereafter "Owner") and are provided to you as
+redistributables.
+
+The Owner hereby grants to you (hereafter "Recipient") a non-exclusive license
+to:
+
+1. Use, copy, or redistribute the Software, including as part of a larger
+   software product distributed commercially.
+2. Use the accompanying interface headers, link the binary libraries into a
+   separately built boot stage such as a Tertiary Program Loader (TPL), and
+   package that stage with other boot stages in a single boot image.
+
+The Recipient shall only use the Software within the scope of authorization
+and, unless explicitly authorized in writing by the Owner, shall not:
+
+1. Decompile, disassemble, reverse engineer, or attempt to derive or distribute
+   the source code of the Software.
+2. Remove, alter, or obscure any copyright, trademark, this license, or any
+   notices contained herein.
+
+Violation of any of the aforementioned terms shall constitute an infringement.
+The Owner reserves the right to fully pursue all legal liabilities of the
+infringing party in accordance with applicable national laws, regulations and
+international conventions, including but not limited to ordering the cessation
+of infringement, claiming compensation for all economic losses, and holding the
+infringing party responsible for corresponding administrative penalties, civil
+liabilities and criminal liabilities.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA OR
+BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO THIS LICENSE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+The Owner reserves the final right to update and revise this statement and
+adjust code authorization rules at any time.
